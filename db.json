@@ -3,7 +3,7 @@
     {
       "id": 1,
       "title": "Build the task table",
-      "status": "New",
+      "status": "In Progress",
       "priority": "High",
       "notes": "Use `react-table` for a flexible implementation.",
       "assignee": "John Doe"
