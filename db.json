@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Build the task table",
+      "status": "New",
+      "priority": "High",
+      "notes": "Use `react-table` for a flexible implementation.",
+      "assignee": "John Doe"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Development"
+    },
+    {
+      "id": 2,
+      "name": "Design"
+    }
+  ],
+  "assignees": [
+    {
+      "id": 1,
+      "name": "John Doe"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith"
+    }
+  ]
+}
