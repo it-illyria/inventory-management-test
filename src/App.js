@@ -1,12 +1,11 @@
 import './App.css';
-import TaskList from './features/tasks/TaskList';
-// import { ThemeProvider } from './contexts/ThemeProvider';
+import './index.css'
+import TaskDashboard from "./components/TaskDashboard";
 
 function App() {
   return (
-
     <div>
-      <TaskList />
+      <TaskDashboard />
     </div>
   );
 }
